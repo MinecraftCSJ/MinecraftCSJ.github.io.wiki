@@ -1,4 +1,4 @@
-<details><summary><a href="https://github.com/MinecraftCSJ/MinecraftCSJ.github.io/wiki">我的世界创世纪服务器指南</a></summary>
+<details><summary><a href="https://github.com/MinecraftCSJ/MinecraftCSJ.github.io/wiki">创世纪指南</a></summary>
 <details><summary>&emsp;<a href="https://github.com/MinecraftCSJ/MinecraftCSJ.github.io/wiki/我的世界指南">我的世界指南</a></summary>
 
 </details> 
