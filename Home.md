@@ -1,1 +1,2 @@
-Welcome to the MinecraftCSJ.github.io wiki!
+# 我的世界创世纪服务器指南
+欢迎来到我的世界创世纪服务器指南，您可以在这里看到帮助，无论是我的世界还是服务器的内容。
